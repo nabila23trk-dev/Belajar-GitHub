@@ -6,4 +6,5 @@ Untuk belajar github harus mengetahui beberapa terminologi berikut:
 5. clone
 7. pull
 8. push
+9. delete
 
