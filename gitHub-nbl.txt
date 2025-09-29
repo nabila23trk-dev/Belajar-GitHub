@@ -4,4 +4,6 @@ Untuk belajar github harus mengetahui beberapa terminologi berikut:
 3. branch
 4. marge
 5. clone
-6. config
+7. pull
+8. push
+
